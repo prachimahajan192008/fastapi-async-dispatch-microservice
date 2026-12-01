@@ -1,0 +1,6 @@
+{
+  "name": "Async Dispatch — FastAPI Microservice",
+  "description": "Containerized FastAPI microservice with BackgroundTasks for async email and webhook dispatches, sliding-window rate limiting, and a multi-stage Docker setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
